@@ -4,7 +4,6 @@
 ✨ **Highlights:**
 
 - 📱 Fully Functional Mobile App built with React Native & Expo
-- 📱 Cross-Platform Support (iOS & Android)
 - 🔐 Authentication with Clerk (Google, Apple & GitHub login)
 - 🧾 List Screen to manage grocery items
 - ✅ Mark Items as Purchased with check functionality
